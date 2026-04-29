@@ -1,0 +1,25 @@
+{
+  "base_url": "https://alternating98.wshopon.com",
+  "eolink": {
+    "space_url": "https://apis.eolink.com",
+    "secret_key": "NqSnnlX8d6c4581924f1f68166bcb599fea059e4a957dfb",
+    "space_id": "space-o74jhl",
+    "project_id": "Up9smF8c6dfa66b4b4ce0934908cd89edd27b3352f93da4",
+    "api_base_path": "/api"
+  },
+  "route_auth": {
+    "openapi_patterns": [
+      "/openapi/2025-04",
+      "/openapi"
+    ],
+    "admin_patterns": [
+      "/api/admin",
+      "/api/v2/admin"
+    ],
+    "public_patterns": [
+      "/api/store",
+      "/login",
+      "/captcha"
+    ]
+  }
+}
